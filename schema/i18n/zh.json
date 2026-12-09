@@ -1,0 +1,7 @@
+{
+  "plugin.iijdpf-dns.name": "IIJ DNS Platform Service",
+  "plugin.iijdpf-dns.description": "通过 IIJ DNS Platform Service 完成 ACME DNS-01 验证。",
+  "plugin.iijdpf-dns.access.apiToken": "API 令牌",
+  "plugin.iijdpf-dns.access.dpmServiceCode": "DPM 服务 代码",
+  "plugin.iijdpf-dns.config.apiEndpoint": "API 端点"
+}

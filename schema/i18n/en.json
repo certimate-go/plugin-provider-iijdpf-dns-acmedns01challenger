@@ -1,0 +1,7 @@
+{
+  "plugin.iijdpf-dns.name": "IIJ DNS Platform Service",
+  "plugin.iijdpf-dns.description": "ACME DNS-01 via IIJ DNS Platform Service.",
+  "plugin.iijdpf-dns.access.apiToken": "API token",
+  "plugin.iijdpf-dns.access.dpmServiceCode": "IIJ Managed DNS Service's service code",
+  "plugin.iijdpf-dns.config.apiEndpoint": "API endpoint URL, defaults to https://api.dns-platform.jp/dpf/v1"
+}

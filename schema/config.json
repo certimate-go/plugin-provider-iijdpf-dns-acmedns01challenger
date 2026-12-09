@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "iijdpf-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiEndpoint",
+        "valueType": "text",
+        "labelKey": "plugin.iijdpf-dns.config.apiEndpoint",
+        "inputType": "url"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "iijdpf-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiToken",
+        "valueType": "secret",
+        "labelKey": "plugin.iijdpf-dns.access.apiToken",
+        "secret": true,
+        "required": true
+      },
+      {
+        "name": "dpmServiceCode",
+        "valueType": "text",
+        "labelKey": "plugin.iijdpf-dns.access.dpmServiceCode",
+        "required": true
+      }
+    ]
+  }
+}
